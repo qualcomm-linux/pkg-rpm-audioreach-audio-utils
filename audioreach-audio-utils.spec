@@ -1,7 +1,7 @@
 %global debug_package %{nil}
 
 Name:           audioreach-audio-utils
-Version:        1.1.1
+Version:        1.1.3
 Release:        1%{?dist}
 Summary:        AudioReach audio route library
 License:        BSD-3-Clause
@@ -57,6 +57,10 @@ find %{buildroot} -name '*.la' -delete
 %{_libdir}/pkgconfig/audioroute.pc
 
 %changelog
+* Fri Dec 11 2026 Febin Francis <ffrancis@qti.qualcomm.com> - 1.1.3-1
+- Update to 1.1.3
+- Add libutil.qti_headers with a dynamic loading helper
+
 * Tue Oct 27 2026 Febin Francis <ffrancis@qti.qualcomm.com> - 1.1.1-1
 - Update to 1.1.1
 - Link libaudioroute against expat
